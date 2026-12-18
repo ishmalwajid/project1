@@ -1,7 +1,17 @@
 .gradle/
-/build/
 /local.properties
 /.idea/
+.DS_Store
 *.iml
+/build/
 /app/build/
-/app/google-services.json
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+# Private Firebase config - each owner adds their own
+google-services.json
+*.env
