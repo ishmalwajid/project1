@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Student Record Manager</string>
+    <string name="title_students">Students</string>
+    <string name="hint_name">Student Name</string>
+    <string name="hint_section">Section</string>
+    <string name="btn_save">Save Student</string>
+    <string name="btn_view">View Students</string>
+    <string name="err_name">Enter the student name</string>
+    <string name="err_section">Enter the section</string>
+    <string name="msg_validation">Please complete all fields.</string>
+    <string name="msg_saved">Saved %1$s</string>
+    <string name="msg_save_failed">Could not save student: %1$s</string>
+    <string name="msg_empty">No students have been saved yet.</string>
+    <string name="msg_loading">Loading students...</string>
+    <string name="msg_read_failed">Could not load students: %1$s</string>
+</resources>
