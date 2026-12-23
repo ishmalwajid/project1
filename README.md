@@ -1,7 +1,7 @@
 # Student Record Manager (MAD Assignment 04)
 
 **Course:** Mobile Application Development (CS02310), The University of Lahore
-**Student:** Muhammad Arham Tariq, 70147460, Section 7W
+**Student:** Ishmal Wajid, 70146012, Section 7W
 
 ## Objective
 
